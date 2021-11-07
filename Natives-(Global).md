@@ -33,6 +33,8 @@ This function is also important and must be called in main() to tell the Discord
 >* **Returns:**
 >    * Always 1.
 
+To learn more about Log Levels, [see this article](https://dsharpplus.github.io/articles/beyond_basics/logging/default.html#log-levels)!
+
 ***
 
 #### <a name="DC_SetActivityText">DC_SetActivityText`(text[], activity_type = DISCORD_ACTIVITY_PLAYING)`</a>
@@ -41,3 +43,5 @@ This function is also important and must be called in main() to tell the Discord
 >    * `activity_type`: Example defines: DISCORD_ACTIVITY_PLAYING, DISCORD_ACTIVITY_LISTENING and DISCORD_ACTIVITY_COMPETING
 >* **Returns:**
 >    * Always 1.
+
+Only PLAYING, LISTENING and COMPETEING are available, but [here](https://dsharpplus.github.io/api/DSharpPlus.Entities.ActivityType.html) are more details.
