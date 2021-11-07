@@ -32,3 +32,11 @@ This function is also important and must be called in main() to tell the Discord
 >    * `lvl`: The level between 1 and 5! (Whatever kind of message, debug, warning, error, etc.)
 >* **Returns:**
 >    * Always 1.
+
+***
+
+#### <a name="DC_SetActivityText">DC_SetActivityText`(text[], activity_type = DISCORD_ACTIVITY_PLAYING)`</a>
+>* **Parameters:**
+>    * `text`: The level between 1 and 5! (Whatever kind of message, debug, warning, error, etc.)
+>* **Returns:**
+>    * Always 1.
