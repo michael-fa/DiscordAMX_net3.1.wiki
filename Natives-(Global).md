@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Global**
 
-#### <a name="DC_SetToken">DC_SetToken`()`</a>
+#### <a name="DC_SetToken">DC_SetToken`(token[])`</a>
 >* **Parameters:**
 >    * `token`: The token as string.
 >* **Returns:**
@@ -11,7 +11,7 @@ Sets the token used by DiscordAMX. Set this in main() only!
 
 ***
 
-#### <a name="DC_SetGuild">DC_SetGuild`()`</a>
+#### <a name="DC_SetGuild">DC_SetGuild`(guildid[])`</a>
 >* **Parameters:**
 >    * `guildid`: The guild's ID as string.
 >* **Returns:**
@@ -21,3 +21,11 @@ Its important to make sure the bot has all the right permissions and intents!
 This function is also important and must be called in main() to tell the DiscordAMX Bot what Discord Server he's working with!
 
 **We currently only support one Discord Guild (Server)!**
+
+***
+
+#### <a name="DC_SetMinLogLevel">DC_SetMinLogLevel`(lvl)`</a>
+>* **Parameters:**
+>    * `lvl`: The level between 1 and 5! (Whatever kind of message, debug, warning, error, etc.)
+>* **Returns:**
+>    * Always 1.
