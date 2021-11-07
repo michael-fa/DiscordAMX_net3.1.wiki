@@ -3,5 +3,6 @@
   * [Core](Natives-(Core))
   * [Global](Natives-(Global))
   * [Channels](Natives-(Channels))
+* [Members](Natives-(Members))
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
