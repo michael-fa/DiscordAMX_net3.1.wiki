@@ -5,4 +5,8 @@
   * [Channels](Natives-(Channels))
   * [Members](Natives-(Members))
 * [Callbacks](Callbacks)
+  * [Core](Callbacks-(Core))
+  * [Global](Callbacks-(Global))
+  * [Channels](Callbacks-(Channels))
+  * [Members](Callbacks-(Members))
 * [Definitions](Definitions)
