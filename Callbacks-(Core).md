@@ -1,4 +1,4 @@
-[Home](Home) ▸ [Callbacks ](Callbacks ) ▸ **Core**
+[Home](Home) ▸ [Callbacks ](Callbacks )
 
 * **OnInit**`()`
 * **OnUnload**`()`
