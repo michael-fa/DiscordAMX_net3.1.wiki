@@ -8,6 +8,7 @@
 * **OnMessage**`(channelid[], memberid[], message[])`
 * **OnMessageDeleted**`(messageid[])`
 * **OnCommand**`(channelid[], memberid[], command[])`
+    * Commands are handled like messages in your script, DiscordAMX's hardcoded command prefix is '/'!
 * **OnReactionAdded**`(emojiid[], messageid[], memberid[], channelid[])`
 * **OnReactionRemoved**`(emojiid[], messageid[], memberid[], channelid[])`
 
