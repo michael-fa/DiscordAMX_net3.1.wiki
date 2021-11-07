@@ -10,4 +10,4 @@
   * [Channels](Callbacks-(Channels))
   * [Members](Callbacks-(Members))
 * [Definitions](Definitions)
-  * [Activity Types](Definitions)Definitions)
+  * [Activity Types](Definitions)(Definitions)
