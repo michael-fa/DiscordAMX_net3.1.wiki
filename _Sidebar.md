@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Natives](Natives)
+  * [Core](Natives-(Corel))
   * [Global](Natives-(Global))
   * [Channels](Natives-(Channels))
 * [Callbacks](Callbacks)
