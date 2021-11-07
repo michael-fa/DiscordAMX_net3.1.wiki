@@ -1,8 +1,11 @@
-[Home](Home) ▸ **Natives**
+[Home](Home) ▸ [Natives](Natives) ▸ **Global**
 
-## [Global](Natives-(Global))
+#### <a name="Streamer_GetTickRate">Streamer_GetTickRate`()`</a>
+>* **Parameters:**
+>    * None.
+>* **Returns:**
+>    * The tick rate.
 
-* [DC_SetToken](Natives-(Global)#DC_SetToken)
+Gets the current global tick rate.
 
-## Notes
-None yet.
+***
