@@ -10,7 +10,7 @@ Sets the token used by DiscordAMX. Set this in main() only!
 
 **Also, this function is needed in order for your DiscordAMX Bot to work!**
 
-This is your bot's token. Please use google and look for Discord Application tutorials if you don't know what to do.
+This is **your bot's token**. Please use google and look for Discord Application tutorials if you don't know what to do.
 
 ***
 
