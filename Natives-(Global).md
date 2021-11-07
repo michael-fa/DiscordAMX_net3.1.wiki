@@ -7,6 +7,6 @@
 >    * Always 1.
 
 Sets the token used by DiscordAMX. Set this in main() only!
-****Also, this function is needed in order for your DiscordAMX Bot to work!
 
+**Also, this function is needed in order for your DiscordAMX Bot to work!**
 ***
