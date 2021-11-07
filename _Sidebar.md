@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Natives](Natives)
   * [Global](Natives-(Global))
-  * [Message](Natives-(Message))
+  * [Channels](Natives-(Channels))
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
