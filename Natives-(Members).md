@@ -1,0 +1,32 @@
+[Home](Home) ▸ [Natives](Natives) ▸ **Members**
+
+#### <a name="DC_GetMemberDisplayName">DC_GetMemberDisplayName`(memberid[], dest_string[])`</a>
+>* **Parameters:**
+>    * `memberid`: The member's ID in string format, to get the nick name from.
+>    * `dest_string`: The string destination (array) to store the member's nick name in.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+
+**This function returns the users changeable "NickName"** - NOT the Discord User account name.
+
+***
+
+#### <a name="DC_GetMemberName">DC_GetMemberName`(memberid[], dest_string[])`</a>
+>* **Parameters:**
+>    * `memberid`: The member's ID in string format, to get the name from.
+>    * `dest_string`: The string destination (array) to store the member's name in.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+
+**This returns the user's Discord Account name, which the user itself cannot change!**
+
+***
+
+#### <a name="DC_GetMemberDiscriminator">DC_GetMemberDiscriminator`(memberid[], dest_string[])`</a>
+>* **Parameters:**
+>    * `memberid`: The member's ID in string format, to get the discriminator from.
+>    * `dest_string`: The string destination (array) to store the member's discriminator  in.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+
+With member discriminator is refered to their 'Username#0001' name.
