@@ -13,4 +13,4 @@
 * **OnReactionRemoved**`(emojiid[], messageid[], memberid[], channelid[])`
 
 ## Notes
-None yet.
+Most of the IDs from Discord Entities are used and passed as strings!
