@@ -1,10 +1,25 @@
 [Home](Home) ▸ **Natives**
 
+## [Core](Natives-(Core))
+* [printc](Natives-(Core)#printc)
+* [SetTimer](Natives-(Core)#SetTimer)
+* [KillTimer](Natives-(Core)#KillTimer)
+
 ## [Global](Natives-(Global))
 
 * [DC_SetToken](Natives-(Global)#DC_SetToken)
 * [DC_SetGuild](Natives-(Global)#DC_SetGuild)
 * [DC_SetMinLogLevel](Natives-(Global)#DC_SetMinLogLevel)
+* [DC_SetActivityText](Natives-(Global)#DC_SetActivityText)
+
+## [Channels](Natives-(Channels))
+* [DC_SendChannelMessage](Natives-(Channels)#DC_SendChannelMessage)
+* [DC_DeleteMessage](Natives-(Channels)#DC_DeleteMessage)
+
+## [Members](Natives-(Members))
+* [DC_GetMemberDisplayName](Natives-(Members)#DC_GetMemberDisplayName)
+* [DC_GetMemberName](Natives-(Members)#DC_GetMemberName)
+* [DC_GetMemberDiscriminator](Natives-(Members)#DC_GetMemberDiscriminator)
 
 ## Notes
 None yet.
