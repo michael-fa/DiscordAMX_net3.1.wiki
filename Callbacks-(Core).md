@@ -3,10 +3,8 @@
 * **OnInit**`()`
 * **OnUnload**`()
 * **OnHeartbeat**`()`
-
 * **OnMemberJoin**`(memberid[])`
 * **OnMemberLeave**`(memberid[])`
-
 * **OnMessage**`(channelid[], memberid[], message[])`
 * **OnMessageDeleted**`(messageid[])`
 * **OnCommand**`(channelid[], memberid[], command[])`
