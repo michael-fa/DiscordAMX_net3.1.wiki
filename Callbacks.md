@@ -13,4 +13,4 @@
 * **OnReactionRemoved**`(emojiid[], messageid[], memberid[], channelid[])`
 
 ## Notes
-Most of the IDs from Discord Entities are used and passed as strings!
+Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts!
