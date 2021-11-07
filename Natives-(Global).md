@@ -1,11 +1,12 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Global**
 
-#### <a name="Streamer_GetTickRate">Streamer_GetTickRate`()`</a>
+#### <a name="DC_SetToken">DC_SetToken`()`</a>
 >* **Parameters:**
->    * None.
+>    * `token`: The token as string.
 >* **Returns:**
->    * The tick rate.
+>    * Always 1.
 
-Gets the current global tick rate.
+Sets the token used by DiscordAMX. Set this in main() only!
+****Also, this function is needed in order for your DiscordAMX Bot to work!
 
 ***
