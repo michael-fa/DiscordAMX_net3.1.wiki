@@ -23,4 +23,4 @@
 
 ## Notes
 
-Please remember that Discord allows only a slow amount of POSTs, REQUESTs. Keep the amount of Natives called in a Second low as to 2-3 calls only!
+Please remember that Discord allows only a slow amount of POSTs, REQUESTs. Keep the amount of Natives called each second low as to 2-3 calls only if you don't know what native is 'dangerous' if handled wrong and reaching discord web-limits!
