@@ -22,4 +22,5 @@
 * [DC_GetMemberDiscriminator](Natives-(Members)#DC_GetMemberDiscriminator)
 
 ## Notes
-None yet.
+
+Please remember that Discord allows only a slow amount of POSTs, REQUESTs. Keep the amount of Natives called in a Second low as to 2-3 calls only!
