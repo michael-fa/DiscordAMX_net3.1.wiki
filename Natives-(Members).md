@@ -1,8 +1,8 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Members**
 
-#### <a name="DC_GetMemberDisplayName">DC_GetMemberDisplayName`(memberid[], dest_string[])`</a>
+#### <a name="DC_GetMemberDisplayName">DC_GetMemberDisplayName`(memberid, dest_string[])`</a>
 >* **Parameters:**
->    * `memberid`: The member's ID in string format, to get the nick name from.
+>    * `memberid`: The member's ID , to get the nick name from.
 >    * `dest_string`: The string destination (array) to store the member's nick name in.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
@@ -11,9 +11,9 @@
 
 ***
 
-#### <a name="DC_GetMemberName">DC_GetMemberName`(memberid[], dest_string[])`</a>
+#### <a name="DC_GetMemberName">DC_GetMemberName`(memberid, dest_string[])`</a>
 >* **Parameters:**
->    * `memberid`: The member's ID in string format, to get the name from.
+>    * `memberid`: The member's ID, to get the name from.
 >    * `dest_string`: The string destination (array) to store the member's name in.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
@@ -22,9 +22,9 @@
 
 ***
 
-#### <a name="DC_GetMemberDiscriminator">DC_GetMemberDiscriminator`(memberid[], dest_string[])`</a>
+#### <a name="DC_GetMemberDiscriminator">DC_GetMemberDiscriminator`(memberid, dest_string[])`</a>
 >* **Parameters:**
->    * `memberid`: The member's ID in string format, to get the discriminator from.
+>    * `memberid`: The member's ID, to get the discriminator from.
 >    * `dest_string`: The string destination (array) to store the member's discriminator  in.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
