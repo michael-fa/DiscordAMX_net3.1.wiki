@@ -31,5 +31,5 @@
 
 With member discriminator is refered to their 'Username#0001' name.
 
-# <b>##Notes:</b>
+## <b>Notes:</b>
 
