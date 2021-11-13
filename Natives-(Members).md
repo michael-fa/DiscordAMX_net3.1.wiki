@@ -33,3 +33,4 @@ With member discriminator is refered to their 'Username#0001' name.
 
 ## <b>Notes:</b>
 
+* DiscordMembers (from the guild the script is conntect to) are handled with ID's. This is experimental as everything for now.
