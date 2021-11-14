@@ -1,4 +1,4 @@
-[Home](Home) ▸ **Natives**
+[Home](Home)
 
 ## Reference
 * [Natives](Natives)
