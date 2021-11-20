@@ -2,6 +2,8 @@
 
 ## [Core](Natives-(Core))
 * [printc](Natives-(Core)#printc)
+* [printf](Natives-(Core)#printf)
+* [formatstr](Natives-(Core)#formatstr)
 * [SetTimer](Natives-(Core)#SetTimer)
 * [KillTimer](Natives-(Core)#KillTimer)
 
