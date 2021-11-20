@@ -22,3 +22,17 @@
 >    * `timerid`: The timer id, as integer.
 >* **Returns:**
 >    * 1 when timer found. 0 if not.
+
+
+***
+
+#### <a name="strformat">strformat`(dest[], size=sizeof dest, bool:pack=true, const format[], {Fixed,Float,_}:...);`</a>
+>* **Parameters:**
+>    * `dest`: The destination to copy the formatted text to.
+>    * `size`: The destination's size.
+>    * `pack`: Should the string be packed? true or false.
+>    * `format`: The formatted string.
+>    * `{Fixed,Float,_}:...`: All the values formatted into destination.
+>* **Returns:**
+>    * Always 1.
+❗ This is a PAWN CORE function, not implemented by DiscordAMX. You can use plenty of CORE functions that come with pawn!
