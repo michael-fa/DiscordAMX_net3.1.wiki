@@ -35,4 +35,5 @@
 >    * `{Fixed,Float,_}:...`: All the values formatted into destination.
 >* **Returns:**
 >    * Always 1.
+
 ❗ This is a PAWN CORE function, not implemented by DiscordAMX. You can use plenty of CORE functions that come with pawn!
