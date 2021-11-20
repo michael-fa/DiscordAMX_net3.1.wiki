@@ -10,7 +10,6 @@
 * Make sure you've got [NET Runtime 5.*](https://dotnet.microsoft.com/download/dotnet/5.0) installed!
 * [Create a Discord Application](https://www.google.com/search?q=samp+discord+application+tutorial&client=firefox-b-d&sxsrf=AOaemvLtMmdaXfuh5JlEw3MLlA6ykYWjhA%3A1636300285402&ei=_fWHYcvKF6aE9u8P4OCYoAU&oq=samp+discord+application+tutorial&gs_lcp=Cgdnd3Mtd2l6EAMyBwgAEEcQsAMyBwgAEEcQsAMyBwgAEEcQsAMyBwgAEEcQsAMyBwgAEEcQsAMyBwgAEEcQsAMyBwgAEEcQsAMyBwgAEEcQsANKBAhBGABQ8gJY8gJgkARoAXACeACAAQCIAQCSAQCYAQCgAQHIAQjAAQE&sclient=gws-wiz&ved=0ahUKEwiLvYbKzYb0AhUmgv0HHWAwBlQQ4dUDCA0&uact=5)
 * Use [the WIKI](https://github.com/michael-fa/DiscordAMX/wiki) to create your own AMX Script!
-* ## :warning: (ALPHA NOTE: ONLY ONE SCRIPT SUPPORTED FOR NOW! Your own Script must be put in /Scripts/ folder AND renamed to 'main.amx')
 
 ## Notes / Warnings:
 
