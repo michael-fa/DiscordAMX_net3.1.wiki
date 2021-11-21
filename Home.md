@@ -17,3 +17,4 @@
 <b>To be able to see the ID's inside your discord application, make sure you have [DEVELOPER MODE](https://discord.com/developers/docs/game-sdk/store) enabled! If something should be changed inside your script to "NONE", use ID "000000000000000000" as a "NULL".
 * Everything is expiremental and not guaranteed to work! Things can changes completely or just slightly depending on how they work out.
 * We VERY soon will support multiple discord servers.
+* Player ID's and other ID's that are actual script-integers start at 1 not 0!  0 = INVALID_USER
