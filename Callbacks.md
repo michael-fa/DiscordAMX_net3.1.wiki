@@ -15,4 +15,4 @@
 ## Notes
 Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts! 
 **EXCEPT: guild's and members**
-The are handled as integers for simplicity's sake.
+They are handled as integers for simplicity's sake.
