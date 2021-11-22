@@ -14,12 +14,6 @@ This is **your bot's token**. Please use google and look for Discord Application
 
 ***
 
-#### <a name="DC_SetGuild">DC_SetGuild`(guildid[])`</a>
->* **Parameters:**
->    * `guildid`: The guild's ID as string.
->* **Returns:**
->    * Always 1 on success, 0 on failure.
-
 Its important to make sure the bot has all the right permissions and intents! 
 This function is also important and must be called in main() to tell the DiscordAMX Bot what Discord Server he's working with!
 
