@@ -14,13 +14,6 @@ This is **your bot's token**. Please use google and look for Discord Application
 
 ***
 
-Its important to make sure the bot has all the right permissions and intents! 
-This function is also important and must be called in main() to tell the DiscordAMX Bot what Discord Server he's working with!
-
-**We currently only support one Discord Guild (Server)!**
-
-***
-
 #### <a name="DC_SetMinLogLevel">DC_SetMinLogLevel`(lvl)`</a>
 >* **Parameters:**
 >    * `lvl`: The level between 1 and 5! (Whatever kind of message, debug, warning, error, etc.)
