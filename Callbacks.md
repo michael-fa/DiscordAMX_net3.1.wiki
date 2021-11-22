@@ -3,14 +3,14 @@
 * **OnInit**`()`
 * **OnUnload**`()`
 * **OnHeartbeat**`()`
-* **OnMemberJoin**`(memberid)`
-* **OnMemberLeave**`(memberid)`
-* **OnMessage**`(channelid[], memberid, message[])`
-* **OnMessageDeleted**`(messageid[])`
-* **OnCommand**`(channelid[], memberid, command[])`
+* **OnMemberJoin**`(guildid[], memberid)`
+* **OnMemberLeave**`(guildid[], memberid)`
+* **OnMessage**`(guildid[],channelid[], memberid, message[])`
+* **OnMessageDeleted**`(guild[], channelid[], messageid[])`
+* **OnCommand**`(guildid[], channelid[], memberid, command[])`
     * Commands are handled like messages in your script, DiscordAMX's hardcoded command prefix is '/'!
-* **OnReactionAdded**`(emojiid[], messageid[], memberid, channelid[])`
-* **OnReactionRemoved**`(emojiid[], messageid[], memberid, channelid[])`
+* **OnReactionAdded**`(guildid[], emojiid[], messageid[], memberid, channelid[])`
+* **OnReactionRemoved**`(guildid[], emojiid[], messageid[], memberid, channelid[])`
 
 ## Notes
 Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts!
