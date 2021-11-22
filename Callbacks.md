@@ -6,7 +6,7 @@
 * **OnMemberJoin**`(guildid[], memberid)`
 * **OnMemberLeave**`(guildid[], memberid)`
 * **OnMessage**`(guildid[],channelid[], memberid, message[])`
-* **OnMessageDeleted**`(guild[], channelid[], messageid[])`
+* **OnMessageDeleted**`(guildid[], channelid[], messageid[])`
 * **OnCommand**`(guildid[], channelid[], memberid, command[])`
     * Commands are handled like messages in your script, DiscordAMX's hardcoded command prefix is '/'!
 * **OnReactionAdded**`(guildid[], emojiid[], messageid[], memberid, channelid[])`
