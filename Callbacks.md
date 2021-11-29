@@ -10,6 +10,8 @@
 * **OnChannelMessageDeleted**`(guildid, channelid[], messageid[])`
 * **OnReactionAdded**`(guildid, emojiid[], messageid[], memberid, channelid[])`
 * **OnReactionRemoved**`(guildid, emojiid[], messageid[], memberid, channelid[])`
+* **OnPrivateReactionAdded**`(emojiid[], messageid[], memberid, channelid[])`
+* **OnPrivateReactionRemoved**`(emojiid[], messageid[], memberid, channelid[])`
 ** **OnPrivateMessage**`(channel[], memberid[], messageid[], msg[])`
 
 ## Notes
