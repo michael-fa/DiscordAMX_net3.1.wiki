@@ -2,7 +2,7 @@
 
 * **OnInit**`()`
 * **OnUnload**`()`
-* **OnHeartbeat**`()`
+* **OnHeartbeat**`(ping)`
 * **OnConsoleInput**`(input[])`
 * **OnMemberJoin**`(guildid, memberid)`
 * **OnMemberLeave**`(guildid, memberid)`
