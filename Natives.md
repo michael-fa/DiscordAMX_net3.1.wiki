@@ -6,7 +6,7 @@
 * [strformat](Natives-(Core)#strformat)
 * [SetTimer](Natives-(Core)#SetTimer)
 * [KillTimer](Natives-(Core)#KillTimer)
-* [gettimestamp](-(Core)#gettimestamp)
+* [gettimestamp](Natives-(Core)#gettimestamp)
 
 ## [Global](Natives-(Global))
 
