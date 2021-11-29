@@ -37,3 +37,11 @@
 >    * Always 1.
 
 ❗ This is a PAWN CORE function, not implemented by DiscordAMX. You can use plenty of CORE functions that come with pawn!
+
+***
+
+#### <a name="strformat">gettimestamp`();`</a>
+>* **Parameters:**
+>    * None.
+>* **Returns:**
+>    * The UNIX time (seconds) as integer.
