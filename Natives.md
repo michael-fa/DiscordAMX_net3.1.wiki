@@ -26,6 +26,9 @@
 ## [DMs](Natives-(DMs))
 * [DC_SendPrivateMessage](Natives-(DMs)#DC_SendPrivateMessage)
 
+## [Guilds](Natives-(Guilds))
+* [DC_GetGuildNamd](Natives-(DMs)#DC_GetGuildName)
+
 ## Notes
 
 Please remember that Discord allows only a slow amount of POSTs, REQUESTs. Keep the amount of Natives called each second low as to 2-3 calls only if you don't know what native is 'dangerous' if handled wrong and reaching discord web-limits!
