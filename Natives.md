@@ -25,6 +25,7 @@
 
 ## [DMs](Natives-(DMs))
 * [DC_SendPrivateMessage](Natives-(DMs)#DC_SendPrivateMessage)
+* [DC_DeleteMessage](Natives-(Channels)#DC_DeleteMessage)
 
 ## [Guilds](Natives-(Guilds))
 * [DC_GetGuildName](Natives-(DMs)#DC_GetGuildName)
