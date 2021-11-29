@@ -15,6 +15,9 @@
 * **OnPrivateReactionRemoved**`(emojiid[], messageid[], memberid, channelid[])`
 * **OnPrivateMessage**`(channel[], memberid[], messageid[], msg[])`
 * **OnPrivateMessageDeleted**`(channelid[], memberid[], message[])`
+* **OnGuildAdded**`(guildid, guildid_long[])`
+     * The original Discord (16-18 digit long ID) is passed as **guildid_long**. The guildid integer is the script-side ID. 
+* **OnGuildRemoved**`(guildid, guildid_long[])`
 
 ## Notes
 Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts, in their whole original 16-18 digit fashion.  
