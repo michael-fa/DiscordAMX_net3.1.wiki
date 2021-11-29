@@ -12,7 +12,8 @@
 * **OnReactionRemoved**`(guildid, emojiid[], messageid[], memberid, channelid[])`
 * **OnPrivateReactionAdded**`(emojiid[], messageid[], memberid, channelid[])`
 * **OnPrivateReactionRemoved**`(emojiid[], messageid[], memberid, channelid[])`
-** **OnPrivateMessage**`(channel[], memberid[], messageid[], msg[])`
+* **OnPrivateMessage**`(channel[], memberid[], messageid[], msg[])`
+* **OnPrivateMessageDeleted`(channelid[], memberid[], message[])`
 
 ## Notes
 Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts, in their whole original 16-18 digit fashion.  
