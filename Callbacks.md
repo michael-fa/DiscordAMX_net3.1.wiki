@@ -3,16 +3,16 @@
 * **OnInit**`()`
 * **OnUnload**`()`
 * **OnHeartbeat**`()`
+* **OnConsoleInput**`(input[])`
 * **OnMemberJoin**`(guildid, memberid)`
 * **OnMemberLeave**`(guildid, memberid)`
-* **OnMessage**`(guildid.channelid[], memberid, message[])`
+* **OnChannelMessage**`(guildid, channelid[], memberid, message[])`
 * **OnMessageDeleted**`(guildid, channelid[], messageid[])`
-* **OnCommand**`(guildid, channelid[], memberid, command[])`
-    * Commands are handled like messages in your script, DiscordAMX's hardcoded command prefix is '/'!
 * **OnReactionAdded**`(guildid, emojiid[], messageid[], memberid, channelid[])`
 * **OnReactionRemoved**`(guildid, emojiid[], messageid[], memberid, channelid[])`
+** **OnPrivateMessage**`(channel[], memberid[], messageid[], msg[])`
 
 ## Notes
-Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts! 
+Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts, in their whole original 16-18 digit fashion.  
 **EXCEPT: guild's and members**
-They are handled as integers for simplicity's sake.
+They are handled as integers for simplicity's sake. Also, for all private DM actions memberid **will be passed as their original, 17-18 digit ID-string**
