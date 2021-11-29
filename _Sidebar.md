@@ -4,5 +4,7 @@
   * [Global](Natives-(Global))
   * [Channels](Natives-(Channels))
   * [Members](Natives-(Members))
+  * [DMs](Natives-(DMs))
+  * [Guilds](Natives-(Guilds))
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
