@@ -1,6 +1,7 @@
 [Home](Home) ▸ [Callbacks ](Callbacks )
 
 * **OnInit**`()`
+    * This is considered as the main entry point for all scripts. However, the *main.amx* will **always** be the first one called on startup, via the **main()** entrypoint, which will only be called for the main script! 
 * **OnUnload**`()`
 * **OnHeartbeat**`(ping)`
 * **OnConsoleInput**`(input[])`
