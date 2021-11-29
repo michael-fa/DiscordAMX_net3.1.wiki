@@ -28,8 +28,8 @@
 
 ## [Guilds](Natives-(Guilds))
 * [DC_GetGuildName](Natives-(DMs)#DC_GetGuildName)
-* [DC_GetGuildName](Natives-(DMs)#DC_GetGuildCount)
-* [DC_GetGuildName](Natives-(DMs)#DC_GetGuildMemberCount)
+* [DC_GetGuildCount](Natives-(DMs)#DC_GetGuildCount)
+* [DC_GetGuildMemberName](Natives-(DMs)#DC_GetGuildMemberCount)
 
 ## Notes
 
