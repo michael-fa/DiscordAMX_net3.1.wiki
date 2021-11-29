@@ -27,7 +27,9 @@
 * [DC_SendPrivateMessage](Natives-(DMs)#DC_SendPrivateMessage)
 
 ## [Guilds](Natives-(Guilds))
-* [DC_GetGuildNamd](Natives-(DMs)#DC_GetGuildName)
+* [DC_GetGuildName](Natives-(DMs)#DC_GetGuildName)
+* [DC_GetGuildName](Natives-(DMs)#DC_GetGuildCount)
+* [DC_GetGuildName](Natives-(DMs)#DC_GetGuildMemberCount)
 
 ## Notes
 
