@@ -13,7 +13,7 @@
 
 ## Notes / Warnings:
 
-* Discord Channel, User, Role, Message or any other ID's, are usually 17-18 digits. 
+* Discord Channel, User, Role, Message or any other ID's, are usually 17-18 digits. Please keep in mind- there is ID handling for **GUILD** members (not users via DM) and guild's, making scripting somewhat easier.
 <b>To be able to see the ID's inside your discord application, make sure you have [DEVELOPER MODE](https://discord.com/developers/docs/game-sdk/store) enabled! If something should be changed inside your script to "NONE", use ID "000000000000000000" as a "NULL".
 * Everything is expiremental and not guaranteed to work! Things can change completely or just slightly depending on how they work out.
-* Player ID's and other ID's that are actual script-integers start at 1 not 0!  0 = INVALID_USER
+* Player ID's and other (scriptside) ID's start at 1 not 0!  0 = INVALID_USER 
