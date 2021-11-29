@@ -40,7 +40,7 @@
 
 ***
 
-#### <a name="strformat">gettimestamp`();`</a>
+#### <a name="gettimestamp">gettimestamp`();`</a>
 >* **Parameters:**
 >    * None.
 >* **Returns:**
