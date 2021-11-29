@@ -7,7 +7,7 @@
 * **OnMemberJoin**`(guildid, memberid)`
 * **OnMemberLeave**`(guildid, memberid)`
 * **OnChannelMessage**`(guildid, channelid[], memberid, message[])`
-* **OnMessageDeleted**`(guildid, channelid[], messageid[])`
+* **OnChannelMessageDeleted**`(guildid, channelid[], messageid[])`
 * **OnReactionAdded**`(guildid, emojiid[], messageid[], memberid, channelid[])`
 * **OnReactionRemoved**`(guildid, emojiid[], messageid[], memberid, channelid[])`
 ** **OnPrivateMessage**`(channel[], memberid[], messageid[], msg[])`
