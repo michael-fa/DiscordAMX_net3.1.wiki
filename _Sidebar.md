@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Natives](Natives)
   * [Core](Natives-(Core))
-  * [INIFile](Natives(INIFile))
+  * [INIFile](Natives-(INIFile))
   * [Global](Natives-(Global))
   * [Channels](Natives-(Channels))
   * [Members](Natives-(Members))
