@@ -2,6 +2,7 @@
 
 #### <a name="DC_GetMemberDisplayName">DC_GetMemberDisplayName`(memberid, dest_string[])`</a>
 >* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
 >    * `memberid`: The member's ID , to get the nick name from.
 >    * `dest_string`: The string destination (array) to store the member's nick name in.
 >* **Returns:**
@@ -13,6 +14,7 @@
 
 #### <a name="DC_GetMemberName">DC_GetMemberName`(memberid, dest_string[])`</a>
 >* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
 >    * `memberid`: The member's ID, to get the name from.
 >    * `dest_string`: The string destination (array) to store the member's name in.
 >* **Returns:**
@@ -24,6 +26,7 @@
 
 #### <a name="DC_GetMemberDiscriminator">DC_GetMemberDiscriminator`(memberid, dest_string[])`</a>
 >* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
 >    * `memberid`: The member's ID, to get the discriminator from.
 >    * `dest_string`: The string destination (array) to store the member's discriminator  in.
 >* **Returns:**
@@ -32,6 +35,7 @@
 
 #### <a name="DC_GetMemberAvatarURL">DC_GetMemberAvatarURL`(memberid, dest_string[])`</a>
 >* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
 >    * `memberid`: The member's ID, to get the Avatar URL from.
 >    * `dest_string`: The string destination (array) to store the member's Avatar URL in.
 >* **Returns:**
