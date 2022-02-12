@@ -29,6 +29,14 @@
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
 
+
+#### <a name="DC_GetMemberAvatarURL">DC_GetMemberAvatarURL`(memberid, dest_string[])`</a>
+>* **Parameters:**
+>    * `memberid`: The member's ID, to get the Avatar URL from.
+>    * `dest_string`: The string destination (array) to store the member's Avatar URL in.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+
 With member discriminator is refered to their 'Username#0001' name.
 
 ## <b>Notes:</b>
