@@ -20,6 +20,8 @@
 * [INI_Write](Natives-(INIFile)#INI_Write)
 * [INI_Read](Natives-(INIFile)#INI_Read)
 * [INI_KeyExists](Natives-(INIFile)#INI_KeyExists)
+* [INI_DeleteKey](Natives-(INIFile)#INI_DeleteKey)
+* [INI_DeleteSection](Natives-(INIFile)#INI_DeleteSection)
 
 
 ## [Channels](Natives-(Channels))
@@ -30,6 +32,7 @@
 * [DC_GetMemberDisplayName](Natives-(Members)#DC_GetMemberDisplayName)
 * [DC_GetMemberName](Natives-(Members)#DC_GetMemberName)
 * [DC_GetMemberDiscriminator](Natives-(Members)#DC_GetMemberDiscriminator)
+* [DC_GetMemberAvatarURL](Natives-(Members)#DC_GetMemberAvatarURL)
 
 ## [DMs](Natives-(DMs))
 * [DC_SendPrivateMessage](Natives-(DMs)#DC_SendPrivateMessage)
