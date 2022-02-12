@@ -14,10 +14,11 @@
 >* **Returns:**
 >    * 1 on success, 0 on failure.
 
-#### <a name="INI_Write">INI_Write`(fileid, key[], section[], data[])`</a>
+#### <a name="INI_Write">INI_Write`(fileid, key[], data[], section[])`</a>
 >* **Parameters:**
->    * `channelid`: The channel ID to send the message to, in string format.
->    * `userid[]`: The DiscordUser, **not a guild member** the message came from. (String, 16-18 digit Discord-type ID)
->    * `msg`: The message, in string format, to send in the channel.
+>    * `fileid`: The fileid of the opened file.
+>    * `key[]`: The key to write data at.
+>    * `data[]`: The data to write.
+>    * `section[]`: The section to write exactly at.
 >* **Returns:**
->    * Always 1.
+>    * 1 on success. 0 on failure.
