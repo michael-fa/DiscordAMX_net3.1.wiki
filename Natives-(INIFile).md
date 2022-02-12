@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **INIFile**
 
-#### <a name="INI_Open"`INI_Open`(file path[])`</a>
+#### <a name="INI_Open">`INI_Open`(file path[])`</a>
 >* **Parameters:**
 >    * `filepath`: The path to the file.. must be inside '/scriptfiles/'!
 >* **Returns:**
