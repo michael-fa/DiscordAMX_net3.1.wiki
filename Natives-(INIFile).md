@@ -31,3 +31,12 @@
 >    * `destination[]`: The destination to retrieve the data.
 >* **Returns:**
 >    * 1 on success. 0 on failure.
+
+#### <a name="INI_Read">INI_KeyExists`(fileid, key[])`</a>
+>* **Parameters:**
+>    * `fileid`: The fileid of the opened file.
+>    * `key[]`: The key to write data at.
+>    * `section[]`: The section where to get the key from.
+>    * `destination[]`: The destination to retrieve the data.
+>* **Returns:**
+>    * 1 on success. 0 on failure.
