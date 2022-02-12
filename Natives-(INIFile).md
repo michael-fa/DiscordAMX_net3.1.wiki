@@ -32,11 +32,18 @@
 >* **Returns:**
 >    * 1 on success. 0 on failure.
 
-#### <a name="INI_Read">INI_KeyExists`(fileid, key[])`</a>
+#### <a name="INI_KeyExists">INI_KeyExists`(fileid, key[], section[])`</a>
+>* **Parameters:**
+>    * `fileid`: The fileid of the opened file.
+>    * `key[]`: The key to look for.
+>    * `section[]`: The section where to get the key from.
+>* **Returns:**
+>    * 1 if key found. 0 if not.
+
+#### <a name="INI_DeleteKey">INI_DeleteKey`(fileid, key[], section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
 >    * `key[]`: The key to write data at.
 >    * `section[]`: The section where to get the key from.
->    * `destination[]`: The destination to retrieve the data.
 >* **Returns:**
->    * 1 on success. 0 on failure.
+>    * 1 if key found. 0 if not.
