@@ -43,7 +43,7 @@
 #### <a name="INI_DeleteKey">INI_DeleteKey`(fileid, key[], section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
->    * `key[]`: The key to write data at.
->    * `section[]`: The section where to get the key from.
+>    * `key[]`: The key to delete.
+>    * `section[]`: The section where to delete the key from.
 >* **Returns:**
 >    * 1 if key found. 0 if not.
