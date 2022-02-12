@@ -47,3 +47,10 @@
 >    * `section[]`: The section where to delete the key from.
 >* **Returns:**
 >    * 1 if key found. 0 if not.
+
+#### <a name="INI_DeleteSection">INI_DeleteSection`(fileid, section[])`</a>
+>* **Parameters:**
+>    * `fileid`: The fileid of the opened file.
+>    * `section[]`: The section to delete the key from.
+>* **Returns:**
+>    * 1 if key found. 0 if not.
