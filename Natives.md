@@ -14,6 +14,11 @@
 * [DC_SetMinLogLevel](Natives-(Global)#DC_SetMinLogLevel)
 * [DC_SetActivityText](Natives-(Global)#DC_SetActivityText)
 
+## [INIFile](Natives-(INIFile))
+* [INI_Open](Natives-(INIFile)#INI_File)
+* [DC_DeleteMessage](Natives-(Channels)#DC_DeleteMessage)
+
+
 ## [Channels](Natives-(Channels))
 * [DC_SendChannelMessage](Natives-(Channels)#DC_SendChannelMessage)
 * [DC_DeleteMessage](Natives-(Channels)#DC_DeleteMessage)
