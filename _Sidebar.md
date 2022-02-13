@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Console Commands](Console Commands)
+* [Console-Commands](Console-Commands)
 * [Natives](Natives)
   * [Core](Natives-(Core))
   * [INIFile](Natives-(INIFile))
