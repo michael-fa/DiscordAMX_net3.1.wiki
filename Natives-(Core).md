@@ -66,6 +66,7 @@
 
 ***
 
+This function does a simple thing; Comparing two strings.
 #### <a name="strequals">strequals`(string[], compare[], ignorecase = true);`</a>
 >* **Parameters:**
 >    * `string`: The string to compare from.
