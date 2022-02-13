@@ -56,3 +56,17 @@ This function also creates the file if not already.
 >    * `section[]`: The section to delete the key from.
 >* **Returns:**
 >    * 1 if section found and deleted. 0 if not.
+
+
+#### <a name="INI_Delete">INI_Delete`(filepath[])`</a>
+>* **Parameters:**
+>    * `filepath`: The file path of the file to delete.
+>* **Returns:**
+>    * 1 if file found and deleted. 0 if not.
+
+
+#### <a name="INI_Exists">INI_Exists`(filepath[])`</a>
+>* **Parameters:**
+>    * `filepath`: The file path of the file to look for.
+>* **Returns:**
+>    * 1 if file found. 0 if not.
