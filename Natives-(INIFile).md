@@ -1,5 +1,13 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **INIFile**
 
+
+#### <a name="INI_Delete">`INI_Delete(filepath[])`</a>
+>* **Parameters:**
+>    * `filepath`: The file path of the file to delete.
+>* **Returns:**
+>    * 1 if file found and deleted. 0 if not.
+
+
 #### <a name="INI_Open">`INI_Open(file path[])`</a>
 >* **Parameters:**
 >    * `filepath`: The path to the file.. must be inside '/scriptfiles/'!
@@ -10,13 +18,13 @@ This function also creates the file if not already.
 
 ***
 
-#### <a name="INI_Close">INI_Close`(fileid)`</a>
+#### <a name="INI_Close">`INI_Close(fileid)`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid that has been opened previously.
 >* **Returns:**
 >    * 1 on success, 0 on failure.
 
-#### <a name="INI_Write">INI_Write`(fileid, key[], data[], section[])`</a>
+#### <a name="INI_Write">`INI_Write(fileid, key[], data[], section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
 >    * `key[]`: The key to write data at.
@@ -25,7 +33,7 @@ This function also creates the file if not already.
 >* **Returns:**
 >    * 1 on success. 0 on failure.
 
-#### <a name="INI_Read">INI_Read`(fileid, key[], section[], destination[])`</a>
+#### <a name="INI_Read">`INI_Read(fileid, key[], section[], destination[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
 >    * `key[]`: The key to read data at.
@@ -34,7 +42,7 @@ This function also creates the file if not already.
 >* **Returns:**
 >    * 1 on success. 0 on failure.
 
-#### <a name="INI_KeyExists">INI_KeyExists`(fileid, key[], section[])`</a>
+#### <a name="INI_KeyExists">`INI_KeyExists(fileid, key[], section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
 >    * `key[]`: The key to look for.
@@ -42,7 +50,7 @@ This function also creates the file if not already.
 >* **Returns:**
 >    * 1 if key found. 0 if not.
 
-#### <a name="INI_DeleteKey">INI_DeleteKey`(fileid, key[], section[])`</a>
+#### <a name="INI_DeleteKey">`INI_DeleteKey(fileid, key[], section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
 >    * `key[]`: The key to delete.
@@ -50,22 +58,14 @@ This function also creates the file if not already.
 >* **Returns:**
 >    * 1 if key found and deleted. 0 if not.
 
-#### <a name="INI_DeleteSection">INI_DeleteSection`(fileid, section[])`</a>
+#### <a name="INI_DeleteSection">`INI_DeleteSection(fileid, section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
 >    * `section[]`: The section to delete the key from.
 >* **Returns:**
 >    * 1 if section found and deleted. 0 if not.
 
-
-#### <a name="INI_Delete">INI_Delete`(filepath[])`</a>
->* **Parameters:**
->    * `filepath`: The file path of the file to delete.
->* **Returns:**
->    * 1 if file found and deleted. 0 if not.
-
-
-#### <a name="INI_Exists">INI_Exists`(filepath[])`</a>
+#### <a name="INI_Exists">`INI_Exists(filepath[])`</a>
 >* **Parameters:**
 >    * `filepath`: The file path of the file to look for.
 >* **Returns:**
