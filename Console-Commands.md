@@ -1,5 +1,11 @@
 [Home](Home) ▸ [Console-Commands](Console-Commands)
 
+#### <a name="exit">exit</a>
+>* **Parameters:**
+>    None.
+>* **Description:**
+>    * Closes the console/program safely and softly.
+
 #### <a name="help">help</a>
 >* **Parameters:**
 >    None.
@@ -23,3 +29,15 @@
 >    * `scriptfile`: The script's amx file **without the `.amx` ending** to reload.
 >* **Description:**
 >    * Reloads script via console.
+
+#### <a name="reloadall">reloadall</a>
+>* **Parameters:**
+>    None.
+>* **Description:**
+>    * Reloads all scripts including the main.amx!
+
+#### <a name="guilds">guilds</a>
+>* **Parameters:**
+>    None.
+>* **Description:**
+>    * Prints all guilds to console including information about them.
