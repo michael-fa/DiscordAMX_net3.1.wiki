@@ -6,7 +6,10 @@
 * [strformat](Natives-(Core)#strformat)
 * [SetTimer](Natives-(Core)#SetTimer)
 * [KillTimer](Natives-(Core)#KillTimer)
+* [Loadscript](Natives-(Core)#Loadscript)
+* [UnloadScript](Natives-(Core)#UnloadScript)
 * [gettimestamp](Natives-(Core)#gettimestamp)
+* [strequals](Natives-(Core)#strequals)
 
 ## [Global](Natives-(Global))
 
