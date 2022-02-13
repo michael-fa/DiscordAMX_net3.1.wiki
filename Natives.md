@@ -15,13 +15,15 @@
 * [DC_SetActivityText](Natives-(Global)#DC_SetActivityText)
 
 ## [INIFile](Natives-(INIFile))
-* [INI_Open](Natives-(INIFile)#INI_Opem)
+* [INI_Delete](Natives-(INIFile)#INI_Delete)
+* [INI_Open](Natives-(INIFile)#INI_Open)
 * [INI_Close](Natives-(INIFile)#INI_Close)
 * [INI_Write](Natives-(INIFile)#INI_Write)
 * [INI_Read](Natives-(INIFile)#INI_Read)
 * [INI_KeyExists](Natives-(INIFile)#INI_KeyExists)
 * [INI_DeleteKey](Natives-(INIFile)#INI_DeleteKey)
 * [INI_DeleteSection](Natives-(INIFile)#INI_DeleteSection)
+* [INI_Exists](Natives-(INIFile)#INI_Exists)
 
 
 ## [Channels](Natives-(Channels))
