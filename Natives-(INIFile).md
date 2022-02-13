@@ -6,6 +6,8 @@
 >* **Returns:**
 >    * The fileid on success, -1 on error.
 
+This function also creates the file if not already.
+
 ***
 
 #### <a name="INI_Close">INI_Close`(fileid)`</a>
