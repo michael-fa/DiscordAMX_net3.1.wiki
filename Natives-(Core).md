@@ -45,3 +45,31 @@
 >    * None.
 >* **Returns:**
 >    * The UNIX time (seconds) as integer.
+
+***
+
+
+#### <a name="LoadScript">LoadScript`(script[]);`</a>
+>* **Parameters:**
+>    * `script[]`: The name of the script's AMX file inside /scripts/
+>* **Returns:**
+>    * 1 if loaded, 0 if not.
+
+***
+
+#### <a name="UnloadScript">UnloadScript`(script[]);`</a>
+>* **Parameters:**
+>    * `script[]`: The name of the script that has been loaded previously.
+>* **Returns:**
+>    * 1 if unloaded successfully, 0 if not.
+
+
+***
+
+#### <a name="strequals">strequals`(string[], compare[], ignorecase = true);`</a>
+>* **Parameters:**
+>    * `string`: The string to compare from.
+>    * `compare`: The string to compare it with.
+>    * `ignorecase`: Mark that higher/lower-case letters should be treated equal.
+>* **Returns:**
+>    * 1 if strings are equal, 0 if not.
