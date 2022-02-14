@@ -32,6 +32,7 @@
 ## [Channels](Natives-(Channels))
 * [DC_SendChannelMessage](Natives-(Channels)#DC_SendChannelMessage)
 * [DC_DeleteMessage](Natives-(Channels)#DC_DeleteMessage)
+* [DC_FindChannel](Natives-(Channels)#DC_FindChannel)
 
 ## [Members](Natives-(Members))
 * [DC_GetMemberDisplayName](Natives-(Members)#DC_GetMemberDisplayName)
