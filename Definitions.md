@@ -19,4 +19,5 @@
 
 #### Constants
 //#define MAX_USERS 50000
+
 //const INVALID_ID -1 //FOR ALL DISCORD ENTITIES
