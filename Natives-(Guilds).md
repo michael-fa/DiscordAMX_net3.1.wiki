@@ -28,5 +28,5 @@
 
 ## <b>Notes:</b>
 
-* DiscordMembers (from the guild the script is conntect to) are handled with ID's. This is experimental as everything for now.
- This technique also applies to guilds.
+* Discord Guilds (available for the bot) are handled with script-ID's. This is experimental as everything for now.
+This technique is also used for members.
