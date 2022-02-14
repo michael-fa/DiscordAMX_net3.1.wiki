@@ -13,6 +13,7 @@ When closed, the file can not be written or 'handled' until opened again. But do
 >* **Returns:**
 >    * 1 if file found and deleted. 0 if not.
 
+***
 
 #### <a name="INI_Open">`INI_Open(file path[])`</a>
 >* **Parameters:**
@@ -29,6 +30,8 @@ This function also creates the file if not already.
 >    * `fileid`: The fileid that has been opened previously.
 >* **Returns:**
 >    * 1 on success, 0 on failure.
+
+***
 
 #### <a name="INI_Write">`INI_Write(fileid, key[], data[], section[])`</a>
 >* **Parameters:**
@@ -48,6 +51,8 @@ This function also creates the file if not already.
 >* **Returns:**
 >    * 1 on success. 0 on failure.
 
+***
+
 #### <a name="INI_KeyExists">`INI_KeyExists(fileid, key[], section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
@@ -55,6 +60,8 @@ This function also creates the file if not already.
 >    * `section[]`: The section where to get the key from.
 >* **Returns:**
 >    * 1 if key found. 0 if not.
+
+***
 
 #### <a name="INI_DeleteKey">`INI_DeleteKey(fileid, key[], section[])`</a>
 >* **Parameters:**
@@ -64,12 +71,16 @@ This function also creates the file if not already.
 >* **Returns:**
 >    * 1 if key found and deleted. 0 if not.
 
+***
+
 #### <a name="INI_DeleteSection">`INI_DeleteSection(fileid, section[])`</a>
 >* **Parameters:**
 >    * `fileid`: The fileid of the opened file.
 >    * `section[]`: The section to delete the key from.
 >* **Returns:**
 >    * 1 if section found and deleted. 0 if not.
+
+***
 
 #### <a name="INI_Exists">`INI_Exists(filepath[])`</a>
 >* **Parameters:**
