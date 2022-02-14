@@ -24,6 +24,15 @@
 
 ***
 
+#### <a name="callpub">callpub `script_file[] public[]`</a>
+>* **Parameters:**
+>    * `script_file[]`: The script's amx file **without the `.amx` ending.**
+>    * `public[]`: The public function's name.
+>* **Description:**
+>    * This calls a public function inside a script, no custom args supported for now.
+
+***
+
 #### <a name="unloadscript">unloadscript `scriptfile[]`</a>
 >* **Parameters:**
 >    * `scriptfile`: The script's amx file **without the `.amx` ending.**
