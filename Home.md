@@ -1,6 +1,7 @@
 [Home](Home)
 
 ## Reference
+* [Console-Commands](Console-Commands)
 * [Natives](Natives)
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
