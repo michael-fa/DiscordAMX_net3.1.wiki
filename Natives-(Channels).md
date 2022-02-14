@@ -22,6 +22,15 @@
 >* **Parameters:**
 >    * `channelid`: The channel ID to send the message to, in string format.
 >    * `userid[]`: The DiscordUser, **not a guild member** the message came from. (String, 16-18 digit Discord-type ID)
->    * `msg`: The message, in string format, to send in the channel.
+>    * `msg[]`: The message, in string format, to send in the channel.
 >* **Returns:**
 >    * Always 1.
+
+#### <a name="DC_FindChannel">DC_FindChannel`(guildid, channel[], destination[])`</a>
+>* **Parameters:**
+>    * `guildid`: The guild ID to work inside.
+>    * `channel[]`: The name, or the string to look for.
+>    * `destination[]`: If a channel with the correct `name` has been found, it's ID will be stored in the destination string. 
+>* **Returns:**
+>    * 1 if one has been found, 0 if no channel was found.
+**This function looks for a channel by it's name.**
