@@ -26,3 +26,11 @@
 >    * 1 on success, 0 on failure.
 
 :bulb: **If you don't know how, just typing a emoji in discord-chat bar and copying it -> pasting it inside the script gives you all the codes fast.** 
+
+#### <a name="DC_RemovePrivateReaction">DC_RemovePrivateReaction(channelid[], messageid[], reaction[])`</a>
+>* **Parameters:**
+>    * `channelid[]`: The channel id where the reaction should be deleed from.
+>    * `messageid[]`: The ID of the message to delete the reaction from.
+>    * `reaaction[]`: The :reaction: string (Emoji as text) that should be removed.
+>* **Returns:**
+>    * 1 on success, 0 on failure.
