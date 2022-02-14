@@ -12,9 +12,18 @@
 
 #### <a name="DC_DeleteMessage">DC_DeleteMessage`(guildid, channelid[], messageid[], reason[])`</a>
 >* **Parameters:**
->    * `channelid`: The channel ID to send the message to, in string format.
->    * `messageid`: The ID of the message that has been sent, in string format.
 >    * `guildid`: The guild's ID
+>    * `channelid`: The channel ID to delete the message in, as string format.
+>    * `messageid`: The ID of the message that should be deleted, as string format.
+>    * `reason`: The reason for the deletion.
+>* **Returns:**
+>    * 1 on success, 0 on failure.
+
+#### <a name="DC_DeletePrivateMessage">DC_DeletePrivateMessage`(channelid[], messageid[], reason[])`</a>
+>* **Parameters:**
+>    * `channelid`: The channel id where the message should be deleted in.
+>    * `messageid`: The ID of the message that should be deleted.
+>    * `reason`: The reason for the deletion.
 >* **Returns:**
 >    * 1 on success, 0 on failure.
 
