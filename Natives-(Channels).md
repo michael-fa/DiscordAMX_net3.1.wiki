@@ -19,22 +19,6 @@
 >* **Returns:**
 >    * 1 on success, 0 on failure.
 
-#### <a name="DC_SendPrivateMessage">DC_SendPrivateMessage`(channelid[], userid[], msg[])`</a>
->* **Parameters:**
->    * `channelid`: The channel ID to send the message to, in string format.
->    * `userid[]`: The DiscordUser, **not a guild member** the message came from. (String, 16-18 digit Discord-type ID)
->    * `msg[]`: The message, in string format, to send in the channel.
->* **Returns:**
->    * Always 1.
-
-#### <a name="DC_DeletePrivateMessage">DC_DeletePrivateMessage`(channelid[], messageid[], reason[])`</a>
->* **Parameters:**
->    * `channelid`: The channel id where the message should be deleted in.
->    * `messageid`: The ID of the message that should be deleted.
->    * `reason`: The reason for the deletion.
->* **Returns:**
->    * 1 on success, 0 on failure.
-
 #### <a name="DC_FindChannel">DC_FindChannel`(guildid, channel[], destination[])`</a>
 >* **Parameters:**
 >    * `guildid`: The guild ID to work inside.
