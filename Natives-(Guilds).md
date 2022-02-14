@@ -24,3 +24,9 @@
 >    * `guildid`: The **script id** of the guild to count the members from.
 >* **Returns:**
 >    * The number of members inside the guild.
+
+
+## <b>Notes:</b>
+
+* DiscordMembers (from the guild the script is conntect to) are handled with ID's. This is experimental as everything for now.
+ This technique also applies to guilds.
