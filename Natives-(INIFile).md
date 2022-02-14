@@ -1,5 +1,11 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **INIFile**
 
+❗ The way INI files are handled is like a 'handler' for each file opened inside a script.
+When opened, the file can stay open and it won't make any trouble. It's designed to stay open for as long as needed.
+If open, you can write to the file any time.. the ID's begin at 0. 
+When closed, the file can not be written or 'handled' until opened again. But don't panic when you get a warning from the discord API inside the console about a message limit, thats normal for now.
+ 
+---
 
 #### <a name="INI_Delete">`INI_Delete(filepath[])`</a>
 >* **Parameters:**
