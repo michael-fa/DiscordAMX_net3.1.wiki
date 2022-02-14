@@ -8,6 +8,8 @@
 >* **Returns:**
 >    * Always 1.
 
+***
+
 #### <a name="DC_DeletePrivateMessage">DC_DeletePrivateMessage`(channelid[], messageid[], reason[])`</a>
 >* **Parameters:**
 >    * `channelid`: The channel id where the message should be deleted in.
@@ -16,6 +18,7 @@
 >* **Returns:**
 >    * 1 on success, 0 on failure.
 
+***
 
 #### <a name="DC_AddPrivateReaction">DC_AddPrivateReaction(channelid[], messageid[], reaction[])`</a>
 >* **Parameters:**
@@ -26,6 +29,8 @@
 >    * 1 on success, 0 on failure.
 
 :bulb: **If you don't know how, just typing a emoji in discord-chat bar and copying it -> pasting it inside the script gives you all the codes fast.** 
+
+***
 
 #### <a name="DC_RemovePrivateReaction">DC_RemovePrivateReaction(channelid[], messageid[], reaction[])`</a>
 >* **Parameters:**
