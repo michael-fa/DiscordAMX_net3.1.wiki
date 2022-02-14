@@ -20,7 +20,7 @@
 
 ***
 
-#### <a name="DC_AddPrivateReaction">DC_AddPrivateReaction(channelid[], messageid[], reaction[])`</a>
+#### <a name="DC_AddPrivateReaction">DC_AddPrivateReaction`(channelid[], messageid[], reaction[])`</a>
 >* **Parameters:**
 >    * `channelid[]`: The channel id where the reaction should be send to.
 >    * `messageid[]`: The ID of the message to react to.
@@ -32,7 +32,7 @@
 
 ***
 
-#### <a name="DC_RemovePrivateReaction">DC_RemovePrivateReaction(channelid[], messageid[], reaction[])`</a>
+#### <a name="DC_RemovePrivateReaction">DC_RemovePrivateReaction`(channelid[], messageid[], reaction[])`</a>
 >* **Parameters:**
 >    * `channelid[]`: The channel id where the reaction should be deleed from.
 >    * `messageid[]`: The ID of the message to delete the reaction from.
