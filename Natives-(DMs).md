@@ -12,6 +12,17 @@
 >* **Parameters:**
 >    * `channelid`: The channel id where the message should be deleted in.
 >    * `messageid`: The ID of the message that should be deleted.
->    * `reason`: The reason for the deletion.
+>    * `reason[]`: The reason for the deletion.
 >* **Returns:**
 >    * 1 on success, 0 on failure.
+
+
+#### <a name="DC_AddPrivateReaction">DC_AddPrivateReaction(channelid[], messageid[], reaction[])`</a>
+>* **Parameters:**
+>    * `channelid[]`: The channel id where the reaction should be send to.
+>    * `messageid[]`: The ID of the message to react to.
+>    * `reaaction[]`: The :reaction: string. (Emoji as text) 
+>* **Returns:**
+>    * 1 on success, 0 on failure.
+
+:bulb: **If you don't know how, just typing a emoji in discord-chat bar and copying it -> pasting it inside the script gives you all the codes fast.** 
