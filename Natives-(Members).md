@@ -46,4 +46,4 @@ With member discriminator is refered to their 'Username#0001' name.
 
 * Discord Members are handled with script-ID's. This is experimental as everything for now.
  This technique also applies to guilds.
-**This means, a member in discord (Guild ID 1) with the ID = 3, is not the same member in Guild ID 2 having the ID = 3. As an example!
+**This means, a member in discord (Guild ID 1) with the ID = 3, is not the same member in Guild ID 2 having the ID = 3. As an example!**
