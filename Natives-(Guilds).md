@@ -1,4 +1,4 @@
-[Home](Home) ▸ [Natives](Natives) ▸ **Gulds**
+[Home](Home) ▸ [Natives](Natives) ▸ **Guilds**
 
 #### <a name="DC_GetGuildName">DC_GetGuildName`(guildid, destination[])`</a>
 >* **Parameters:**
