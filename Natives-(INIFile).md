@@ -15,7 +15,7 @@ When closed, the file can not be written or 'handled' until opened again. But do
 
 ***
 
-#### <a name="INI_Open">`INI_Open(file path[])`</a>
+#### <a name="INI_Open">`INI_Open(file_path[])`</a>
 >* **Parameters:**
 >    * `filepath`: The path to the file.. must be inside '/scriptfiles/'!
 >* **Returns:**
@@ -38,9 +38,11 @@ This function also creates the file if not already.
 >    * `fileid`: The fileid of the opened file.
 >    * `key[]`: The key to write data at.
 >    * `data[]`: The data to write.
->    * `section[]`: The section to write exactly at.
+>    * `section[]`: The section to write exactly at. 
 >* **Returns:**
 >    * 1 on success. 0 on failure.
+
+***
 
 #### <a name="INI_Read">`INI_Read(fileid, key[], section[], destination[])`</a>
 >* **Parameters:**
@@ -50,6 +52,48 @@ This function also creates the file if not already.
 >    * `destination[]`: The destination to retrieve the data.
 >* **Returns:**
 >    * 1 on success. 0 on failure.
+
+***
+
+#### <a name="INI_WriteInt">`INI_WriteInt(fileid, key[], value, section[])`</a>
+>* **Parameters:**
+>    * `fileid`: The fileid of the opened file.
+>    * `key[]`: The key to write data at.
+>    * `value[]`: The integer value to write.
+>    * `section[]`: The section to write exactly at. 
+>* **Returns:**
+>    * 1 on success. 0 on failure.
+
+***
+
+#### <a name="INI_ReadInt">`INI_ReadInt(fileid, key[], section[])`</a>
+>* **Parameters:**
+>    * `fileid`: The fileid of the opened file.
+>    * `key[]`: The key to write data at.
+>    * `section[]`: The section to write exactly at. 
+>* **Returns:**
+>    * The value.
+
+***
+
+#### <a name="INI_ReadFloat">`INI_ReadFloat(fileid, key[], section[])`</a>
+>* **Parameters:**
+>    * `fileid`: The fileid of the opened file.
+>    * `key[]`: The key to write data at.
+>    * `section[]`: The section to write exactly at. 
+>* **Returns:**
+>    * The float value.
+
+***
+
+#### <a name="INI_WriteFloat">`INI_WriteFloat(fileid, key[], Float:value, section[])`</a>
+>* **Parameters:**
+>    * `fileid`: The fileid of the opened file.
+>    * `key[]`: The key to write data at.
+>    * `Float:value`: The float value to write.
+>    * `section[]`: The section to write exactly at. 
+>* **Returns:**
+>    * True on success, false on failure.
 
 ***
 
