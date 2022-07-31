@@ -26,7 +26,7 @@
 >    * The number of members inside the guild.
 
 
-## <b>Notes:</b>
+## <b>How it works (script ids):</b>
+On the bot's startup, all discord servers and their users are scanned for the first time. After everything has been retrieved, each discord server has an simple (just for this programs own use) **integer ID applied.** 
 
-* Discord Guilds (available for the bot) are handled with script-ID's. This is experimental as everything for now.
-This technique is also used for members.
+This makes refering to discord guilds in natives easier.
