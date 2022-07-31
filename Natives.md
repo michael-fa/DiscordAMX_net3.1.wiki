@@ -1,6 +1,6 @@
 [Home](Home) ▸ **Natives**
 
-⚠️  ❗ **It's important to note that these are `only` DiscordAMX's pawn natives. More are added by the pawn library itself! 
+⚠️  ❗ **It's important to note that these are `only` DiscordAMX's pawn natives. More are added by the pawn library itself!**
 
 ## [Core](Natives-(Core))
 * [SetTimer](Natives-(Core)#SetTimer)
