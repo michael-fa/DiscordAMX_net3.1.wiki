@@ -27,6 +27,6 @@
 
 
 ## <b>How it works (script ids):</b>
-On the bot's startup, all discord servers and their users are scanned for the first time. After everything has been retrieved, each discord server has an simple (just for this programs own use) **integer ID applied.** 
+On the bot's startup, all discord servers(guilds) and their users are scanned for the first time. After everything has been retrieved, each discord server has an simple (just for this programs own use) **integer ID applied.** 
 
 This makes refering to discord guilds in natives easier.
