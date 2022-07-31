@@ -1,13 +1,15 @@
 [Home](Home) ▸ [Callbacks ](Callbacks )
 
 * **OnInit**`()`
-    * This is considered as the main entry point for all scripts. However, the *main.amx* will **always** be the first one called on startup, via the **main()** entrypoint, which will only be called for the main script! 
+    * This is considered as the main entry point for the main script. The *main.amx* is called first with its **main()** entry point, aswell as the **OnInit** callback. 
+* **OnFilterscriptInit**`()` 
+    * This callback will be called for every filterscript, meaning additional scripts. This is for all scripts, but not the main.amx. (see above)
 * **OnUnload**`()`
 * **OnHeartbeat**`(ping)`
 * **OnConsoleInput**`(input[])`
 * **OnMemberJoin**`(guildid, memberid)`
 * **OnMemberLeave**`(guildid, memberid)`
-* **OnChannelMessage**`(guildid, channelid[], memberid, message[])`
+* **OnChannelMessage**`(guildid, channelid[], memberid, content[])`
 * **OnChannelMessageDeleted**`(guildid, channelid[], messageid[])`
 * **OnReactionAdded**`(guildid, emojiid[], messageid[], memberid, channelid[])`
 * **OnReactionRemoved**`(guildid, emojiid[], messageid[], memberid, channelid[])`
@@ -18,6 +20,8 @@
 * **OnGuildAdded**`(guildid, guildid_long[])`
      * The original Discord (16-18 digit long ID) is passed as **guildid_long**. The guildid integer is the script-side ID. 
 * **OnGuildRemoved**`(guildid, guildid_long[])`
+* **OnThreadMessage**`(guildid, channelid[], threadid[], memberid, messageid[], content[])`
+* **OnThreadMessageDeleted**`(guildid, channelid[], messageid[])`
 
 ## Notes
 Most of the IDs from Discord Entities are used and passed as strings inside the pawn scripts, in their whole original 16-18 digit fashion.  
