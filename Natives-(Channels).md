@@ -75,7 +75,8 @@
 >    * `destination[]`: If a channel with the correct `name` has been found, it's ID will be stored in the destination string. 
 >* **Returns:**
 >    * 1 if one has been found, 0 if no channel was found.
-    **This function looks for a channel by it's name.**
+
+   **This function looks for a channel by it's name.**
 
 ***
 
