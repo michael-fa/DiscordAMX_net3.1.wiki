@@ -45,7 +45,7 @@
 * [DC_SendEmbed](Natives-(Channels)#DC_SendEmbed)
 * [DC_FindChannel](Natives-(Channels)#DC_FindChannel)
 * [DC_GetChannelName](Natives-(Channels)#DC_GetChannelName)
-* [DC_GetChannelTopic](Natives-(Channels)#DC_GetChannelTopic
+* [DC_GetChannelTopic](Natives-(Channels)#DC_GetChannelTopic)
 * [DC_GetChannelMention](Natives-(Channels)#DC_GetChannelMention)
 * [DC_GetChannelType](Natives-(Channels)#DC_GetChannelType)
 
