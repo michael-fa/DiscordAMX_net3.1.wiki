@@ -63,8 +63,7 @@ With member discriminator is refered to their 'Username#0001' name.
 
    ⚠️ **Currently untested, open an issue if it's not working!**
 
-## <b>Notes:</b>
+## <b>How it works (script ids):</b>
+On the programs startup, all discord servers and their users are scanned for the first time. After everything has been retrieved, each discord server has an simple (just for this programs own use) **integer ID applied.** 
 
-* Discord Members are handled with script-ID's. This is experimental as everything for now.
- This technique also applies to guilds.
-**This means, a member in discord (Guild ID 1) with the ID = 3, is not the same member in Guild ID 2 having the ID = 3. As an example!**
+This makes refering to discord guilds in natives easier.
