@@ -8,6 +8,7 @@
 * [Loadscript](Natives-(Core)#Loadscript)
 * [UnloadScript](Natives-(Core)#UnloadScript)
 * [gettimestamp](Natives-(Core)#gettimestamp)
+* [CallRemoteFunction](Natives-(Core)#CallRemoteFunction)
 
 ## [Global](Natives-(Global))
 
@@ -33,8 +34,20 @@
 
 ## [Channels](Natives-(Channels))
 * [DC_SendChannelMessage](Natives-(Channels)#DC_SendChannelMessage)
+* [DC_CreateChannel](Natives-(Channels)#DC_CreateChannel)
+* [DC_DeleteChannel](Natives-(Channels)#DC_DeleteChannel)
+* [DC_SendPrivateMessage](Natives-(Channels)#DC_SendPrivateMessage)
+* [DC_SendPrivateMessageEx](Natives-(Channels)#DC_SendPrivateMessageEx)
+* [DC_DeletePrivateMessage](Natives-(Channels)#DC_DeletePrivateMessage)
+* [DC_SendChannelMessage](Natives-(Channels)#DC_SendChannelMessage)
+* [DC_SendChannelMessageEx](Natives-(Channels)#DC_SendChannelMessageEx)
 * [DC_DeleteMessage](Natives-(Channels)#DC_DeleteMessage)
+* [DC_SendEmbed](Natives-(Channels)#DC_SendEmbed)
 * [DC_FindChannel](Natives-(Channels)#DC_FindChannel)
+* [DC_GetChannelName](Natives-(Channels)#DC_GetChannelName)
+* [DC_GetChannelTopic](Natives-(Channels)#DC_GetChannelTopic
+* [DC_GetChannelMention](Natives-(Channels)#DC_GetChannelMention)
+* [DC_GetChannelType](Natives-(Channels)#DC_GetChannelType)
 
 ## [Members](Natives-(Members))
 * [DC_GetMemberDisplayName](Natives-(Members)#DC_GetMemberDisplayName)
