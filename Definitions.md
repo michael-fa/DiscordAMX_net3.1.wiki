@@ -18,6 +18,7 @@
 
 
 #### Constants
-//#define MAX_USERS 50000
-
-//const INVALID_ID -1 //FOR ALL DISCORD ENTITIES
+    #define MAX_USERS                      50000
+    #define MAX_GAMES                      200
+    #define INVALID_USER_ID                -1
+    #define INVALID_TIMER_ID               -1
