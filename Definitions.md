@@ -7,13 +7,14 @@
 
 
 #### Channel Types
+
     #define CHANNEL_TYPE_TEXT                               (0)
-#define CHANNEL_TYPE_PRIVATE                            (1)
-#define CHANNEL_TYPE_VOICE                              (2)
-#define CHANNEL_TYPE_GROUP                              (3)
-#define CHANNEL_TYPE_CATEGORY                           (4)
-#define CHANNEL_TYPE_NEWS                               (5)
-#define CHANNEL_TYPE_THREAD                             (11)
+    #define CHANNEL_TYPE_PRIVATE                            (1)
+    #define CHANNEL_TYPE_VOICE                              (2)
+    #define CHANNEL_TYPE_GROUP                              (3)
+    #define CHANNEL_TYPE_CATEGORY                           (4)
+    #define CHANNEL_TYPE_NEWS                               (5)
+    #define CHANNEL_TYPE_THREAD                             (11)
 
 
 #### Constants
