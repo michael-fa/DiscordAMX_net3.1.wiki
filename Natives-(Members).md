@@ -42,6 +42,27 @@ With member discriminator is refered to their 'Username#0001' name.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
 
+***
+
+#### <a name="DC_GetGuildMemberID">DC_GetGuildMemberID`(guildid, memberid, dest_string[])`</a>
+>* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
+>    * `memberid`: The member's ID, to get the discord-side 17-18 digit id.
+>    * `dest_string`: The string destination (array) to store the member's discord ID in.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+
+***
+
+#### <a name="DC_BanGuildMember">DC_BanGuildMember`(guildid, memberid, dest_string[])`</a>
+>* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
+>    * `memberid`: The id of the member to ban.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+
+   ⚠️ **Currently untested, open an issue if it's not working!
+
 ## <b>Notes:</b>
 
 * Discord Members are handled with script-ID's. This is experimental as everything for now.
