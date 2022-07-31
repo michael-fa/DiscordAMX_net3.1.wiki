@@ -115,4 +115,4 @@
 >    * `guildid`: The guild ID to work inside.
 >    * `channelid[]`: The channel's id as string.
 >* **Returns:**
->    * 1 if one has been found, 0 if no channel was found.
+>    * The channel [type as an integer](https://github.com/michael-fa/DiscordAMX/wiki/Definitions#channel-types). 
