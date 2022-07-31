@@ -23,11 +23,12 @@
 
 ***
 
-#### <a name="DC_SendChannelMessage">DC_SendChannelMessage`(guildid, channelid[], msg[])`</a>
+#### <a name="DC_SendChannelMessage">DC_SendChannelMessage`(guildid, channelid[], msg[], out_id[] = '\0')`</a>
 >* **Parameters:**
+>    * `guildid`: The guild's ID
 >    * `channelid`: The channel ID to send the message to, in string format.
 >    * `msg`: The message, in string format, to send in the channel.
->    * `guildid`: The guild's ID
+>    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '\0'!
 >* **Returns:**
 >    * Always 1.
 
@@ -44,11 +45,73 @@
 
 ***
 
+#### <a name="DC_SendPrivateMessage">DC_SendPrivateMessage`(guildid, channelid[], msg[], out_id[] = '\0')`</a>
+>* **Parameters:**
+>    * `channelid`: The channel ID to send the message to, in string format.
+>    * `msg`: The message, in string format, to send in the channel.
+>    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '\0'!
+>* **Returns:**
+>    * Always 1.
+
+***
+
+#### <a name="DC_SendEmbedImage">DC_SendEmbedImage`guildid, channelid[], image_url[], title[], description[], out_id[] = '\0')`</a>
+>* **Parameters:**
+>    * `guildid`: The guild where the channel is located in.
+>    * `channelid[]`: The channel's id to send a message in, as a 17-18 digit string.
+>    * `image_url[]`: The url of the image, as a string.
+>    * `title[]`: The image title as a string.
+>    * `description[]`: The image description as a string.
+>    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '\0'!
+>* **Returns:**
+>    * Always 1.
+
+***
+
 #### <a name="DC_FindChannel">DC_FindChannel`(guildid, channel[], destination[])`</a>
 >* **Parameters:**
 >    * `guildid`: The guild ID to work inside.
->    * `channel[]`: The name, or the string to look for.
+>    * `channel_name[]`: The name, or the string to look for.
 >    * `destination[]`: If a channel with the correct `name` has been found, it's ID will be stored in the destination string. 
+>* **Returns:**
+>    * 1 if one has been found, 0 if no channel was found.
+
+***
+
+#### <a name="DC_GetChannelName">DC_GetChannelName`(guildid, channel[], destination[])`</a>
+>* **Parameters:**
+>    * `guildid`: The guild ID to work inside.
+>    * `channelid[]`: The channel's id as string.
+>    * `destination[]`: Where to store the channels name, if one found.
+>* **Returns:**
+>    * 1 if one has been found, 0 if no channel was found.
+
+***
+
+#### <a name="DC_GetChannelTopic">DC_GetChannelTopic`(guildid, channel[], destination[])`</a>
+>* **Parameters:**
+>    * `guildid`: The guild ID to work inside.
+>    * `channelid[]`: The channel's id as string.
+>    * `destination[]`: Where to store the channels topic, if one found.
+>* **Returns:**
+>    * 1 if one has been found, 0 if no channel was found.
+
+***
+
+#### <a name="DC_GetChannelMention">DC_GetChannelMention`(guildid, channel[], destination[])`</a>
+>* **Parameters:**
+>    * `guildid`: The guild ID to work inside.
+>    * `channelid[]`: The channel's id as string.
+>    * `destination[]`: Where to store the channels mention, if one found.
+>* **Returns:**
+>    * 1 if one has been found, 0 if no channel was found.
+
+***
+
+#### <a name="DC_GetChannelType">DC_GetChannelType`(guildid, channel[])`</a>
+>* **Parameters:**
+>    * `guildid`: The guild ID to work inside.
+>    * `channelid[]`: The channel's id as string.
 >* **Returns:**
 >    * 1 if one has been found, 0 if no channel was found.
 
