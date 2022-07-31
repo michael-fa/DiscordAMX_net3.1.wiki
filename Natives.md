@@ -1,15 +1,13 @@
 [Home](Home) ▸ **Natives**
 
+⚠️  ❗ **It's important to note that these are `only` DiscordAMX's pawn natives. More are added by the pawn library itself! 
+
 ## [Core](Natives-(Core))
-* [printc](Natives-(Core)#printc)
-* [printf](Natives-(Core)#printf)
-* [strformat](Natives-(Core)#strformat)
 * [SetTimer](Natives-(Core)#SetTimer)
 * [KillTimer](Natives-(Core)#KillTimer)
 * [Loadscript](Natives-(Core)#Loadscript)
 * [UnloadScript](Natives-(Core)#UnloadScript)
 * [gettimestamp](Natives-(Core)#gettimestamp)
-* [strequals](Natives-(Core)#strequals)
 
 ## [Global](Natives-(Global))
 
@@ -23,6 +21,10 @@
 * [INI_Close](Natives-(INIFile)#INI_Close)
 * [INI_Write](Natives-(INIFile)#INI_Write)
 * [INI_Read](Natives-(INIFile)#INI_Read)
+* [INI_WriteInt](Natives-(INIFile)#INI_WriteInt)
+* [INI_ReadInt](Natives-(INIFile)#INI_ReadInt)
+* [INI_WriteFloat](Natives-(INIFile)#INI_WriteFloat)
+* [INI_ReadFloat](Natives-(INIFile)#INI_ReadFloat)
 * [INI_KeyExists](Natives-(INIFile)#INI_KeyExists)
 * [INI_DeleteKey](Natives-(INIFile)#INI_DeleteKey)
 * [INI_DeleteSection](Natives-(INIFile)#INI_DeleteSection)
