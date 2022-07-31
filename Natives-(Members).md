@@ -61,7 +61,7 @@ With member discriminator is refered to their 'Username#0001' name.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
 
-   ⚠️ **Currently untested, open an issue if it's not working!
+   ⚠️ **Currently untested, open an issue if it's not working!**
 
 ## <b>Notes:</b>
 
