@@ -23,12 +23,12 @@
 
 ***
 
-#### <a name="DC_SendChannelMessage">DC_SendChannelMessage`(guildid, channelid[], msg[], out_id[] = '\0')`</a>
+#### <a name="DC_SendChannelMessage">DC_SendChannelMessage`(guildid, channelid[], msg[], out_id[] = '0')`</a>
 >* **Parameters:**
 >    * `guildid`: The guild's ID
 >    * `channelid[]`: The channel/thread ID to send the message to, in string format. 
 >    * `msg`: The message, in string format, to send in the channel.
->    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '\0'!
+>    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '0'!
 >* **Returns:**
 >    * Always 1.
 
@@ -50,24 +50,24 @@
 
 ***
 
-#### <a name="DC_SendPrivateMessage">DC_SendPrivateMessage`(guildid, channelid[], msg[], out_id[] = '\0')`</a>
+#### <a name="DC_SendPrivateMessage">DC_SendPrivateMessage`(guildid, channelid[], msg[], out_id[] = '0')`</a>
 >* **Parameters:**
 >    * `channelid`: The channel ID to send the message to, in string format.
 >    * `msg`: The message, in string format, to send in the channel.
->    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '\0'!
+>    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '0'!
 >* **Returns:**
 >    * Always 1.
 
 ***
 
-#### <a name="DC_SendEmbeddedImage">DC_SendEmbeddedImage`(guildid = -1, channelid[], image_url[], title[], description[], out_id[] = '\0')`</a>
+#### <a name="DC_SendEmbeddedImage">DC_SendEmbeddedImage`(guildid = -1, channelid[], image_url[], title[], description[], out_id[] = '0')`</a>
 >* **Parameters:**
 >    * `guildid`: The guild where the channel is located in. Leave it to `-1` if you send it in a DM channel.
 >    * `channelid[]`: The channel/thread id to send a message in, as a 17-18 digit string.
 >    * `image_url[]`: The url of the image, as a string.
 >    * `title[]`: The image title as a string.
 >    * `description[]`: The image description as a string.
->    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '\0'!
+>    * `out_id[]`: (Optional) The value to store the id of the just send value in. ❗ If not used, set it to '0'!
 >* **Returns:**
 >    * Always 1.
 
