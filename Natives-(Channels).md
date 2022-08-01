@@ -55,7 +55,7 @@
 
 ***
 
-#### <a name="DC_SendEmbedImage">DC_SendEmbedImage`guildid, channelid[], image_url[], title[], description[], out_id[] = '\0')`</a>
+#### <a name="DC_SendEmbeddedImage">DC_SendEmbeddedImage`guildid, channelid[], image_url[], title[], description[], out_id[] = '\0')`</a>
 >* **Parameters:**
 >    * `guildid`: The guild where the channel is located in.
 >    * `channelid[]`: The channel's id to send a message in, as a 17-18 digit string.
