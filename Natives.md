@@ -42,7 +42,7 @@
 * [DC_SendChannelMessage](Natives-(Channels)#DC_SendChannelMessage)
 * [DC_SendChannelMessageEx](Natives-(Channels)#DC_SendChannelMessageEx)
 * [DC_DeleteMessage](Natives-(Channels)#DC_DeleteMessage)
-* [DC_SendEmbed](Natives-(Channels)#DC_SendEmbed)
+* [DC_SendEmbeddedImage](Natives-(Channels)#DC_SendEmbeddedImage)
 * [DC_FindChannel](Natives-(Channels)#DC_FindChannel)
 * [DC_GetChannelName](Natives-(Channels)#DC_GetChannelName)
 * [DC_GetChannelTopic](Natives-(Channels)#DC_GetChannelTopic)
