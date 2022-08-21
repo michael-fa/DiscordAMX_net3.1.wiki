@@ -1,19 +1,5 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Global**
 
-#### <a name="DC_SetToken">DC_SetToken`(token[])`</a>
->* **Parameters:**
->    * `token`: The token as string.
->* **Returns:**
->    * Always 1.
-
-Sets the token used by DiscordAMX. Set this in main() only!
-
-**Also, this function is needed in order for your DiscordAMX Bot to work!**
-
-This is **your bot's token**. Please use google and look for Discord Application tutorials if you don't know what to do.
-
-***
-
 #### <a name="DC_SetMinLogLevel">DC_SetMinLogLevel`(lvl)`</a>
 >* **Parameters:**
 >    * `lvl`: The level between 1 and 5! (Whatever kind of message, debug, warning, error, etc.)
