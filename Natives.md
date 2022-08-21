@@ -12,7 +12,6 @@
 
 ## [Global](Natives-(Global))
 
-* [DC_SetToken](Natives-(Global)#DC_SetToken)
 * [DC_SetMinLogLevel](Natives-(Global)#DC_SetMinLogLevel)
 * [DC_SetActivityText](Natives-(Global)#DC_SetActivityText)
 
