@@ -53,6 +53,9 @@
 * [DC_GetMemberName](Natives-(Members)#DC_GetMemberName)
 * [DC_GetMemberDiscriminator](Natives-(Members)#DC_GetMemberDiscriminator)
 * [DC_GetMemberAvatarURL](Natives-(Members)#DC_GetMemberAvatarURL)
+* [DC_BanMember](Natives-(Members)#DC_BanMember)
+* [DC_UnbanMember](Natives-(Members)#DC_UnbanMember)
+* [DC_TimeoutMember](Natives-(Members)#DC_TimeoutMember)
 
 ## [DMs](Natives-(DMs))
 * [DC_SendPrivateMessage](Natives-(DMs)#DC_SendPrivateMessage)
