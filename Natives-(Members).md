@@ -54,16 +54,35 @@ With member discriminator is refered to their 'Username#0001' name.
 
 ***
 
-#### <a name="DC_BanGuildMember">DC_BanGuildMember`(guildid, memberid, dest_string[])`</a>
+#### <a name="DC_BanMember">DC_BanMember`(guildid, memberid, delete_messages_days = 0, reason[])`</a>
 >* **Parameters:**
 >    * `guildid`: The Guild with the target user in it.
 >    * `memberid`: The id of the member to ban.
+>    * `delete_messages_days`: The amount of days worth of messages from this user to be deleted.
+>    * `reason[]`: The ban reason.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
-
    ⚠️ **Currently untested, open an issue if it's not working!**
 
-## <b>How it works (script ids):</b>
+#### <a name="DC_UnbanMember">DC_UnbanMember`(guildid, memberid)`</a>
+>* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
+>    * `memberid`: The id of the member to unban.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+   ⚠️ **Currently untested, open an issue if it's not working!**
+ 
+#### <a name="DC_TimeoutMember">DC_TimeoutMember`(guildid, memberid)`</a>
+>* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
+>    * `memberid`: The id of the member to timeout.
+>    * `seconds`: The amount of seconds for the player to be timed out.
+>    * `reason[]`: The reason for the timeout.
+>* **Returns:**
+>    * Always 1 on success, 0 on failure.
+   ⚠️ **Currently untested, open an issue if it's not working!**
+
+## <b>How it works (script-side ids):</b>
 On the bot's startup, all discord servers and their users are scanned for the first time. After everything has been retrieved, each discord server has an simple (just for this programs own use) **integer ID applied.** 
 
 This makes refering to discord guilds in natives easier.
