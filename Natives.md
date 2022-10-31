@@ -73,6 +73,12 @@
 * [DC_GetGuildCount](Natives-(DMs)#DC_GetGuildCount)
 * [DC_GetGuildMemberCount](Natives-(DMs)#DC_GetGuildMemberCount)
 
+## [Reactions](Natives-(Reactions))
+* [DC_AddReaction](Natives-(DMs)#DC_AddReaction)
+* [DC_RemoveReaction](Natives-(DMs)#DC_RemoveReaction)
+* [DC_AddPrivateReaction](Natives-(DMs)#DC_AddPrivateReaction)
+* [DC_RemovePrivateReaction](Natives-(DMs)#DC_RemovePrivateReaction)
+
 ## Notes
 
 Please remember that Discord allows only a slow amount of POSTs, REQUESTs. Keep the amount of Natives called each second low as to 2-3 calls only if you don't know what native is 'dangerous' if handled wrong and reaching discord web-limits!
