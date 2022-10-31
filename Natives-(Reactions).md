@@ -1,5 +1,9 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Reactions**
 
+**_**For the emoji/reaction-ids, use developer mode in discord to show the ids in the emoji list (right click on emoji).**_**
+
+***
+
 #### <a name="DC_AddReaction">DC_AddReaction`(guildid, channelid[], messageid[], reaction[])`</a>
 >* **Parameters:**
 >    * `guildid`: The **script ID** of the guild.
@@ -8,8 +12,6 @@
 >    * `reaction[]`: The reaction id (emoji id) to add.
 >* **Returns:**
 >    * 1 if the reaction has been added, 0 if not.
-
-**For the emoji/reaction-ids, use developer mode in discord to show the ids in the emoji list (right click on emoji).**
 
 ***
 
@@ -22,7 +24,6 @@
 >    * 1 if the reaction has been added, 0 if not.
 
 ⚠️ This is for DM channels only.
-**For the emoji/reaction-ids, use developer mode in discord to show the ids in the emoji list (right click on emoji).**
 
 ***
 
