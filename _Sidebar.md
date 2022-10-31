@@ -8,5 +8,6 @@
   * [Members](Natives-(Members))
   * [DMs](Natives-(DMs))
   * [Guilds](Natives-(Guilds))
+  * [Reactions](Natives-(Reactions))
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
