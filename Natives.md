@@ -74,10 +74,10 @@
 * [DC_GetGuildMemberCount](Natives-(DMs)#DC_GetGuildMemberCount)
 
 ## [Reactions](Natives-(Reactions))
-* [DC_AddReaction](Natives-(DMs)#DC_AddReaction)
-* [DC_RemoveReaction](Natives-(DMs)#DC_RemoveReaction)
-* [DC_AddPrivateReaction](Natives-(DMs)#DC_AddPrivateReaction)
-* [DC_RemovePrivateReaction](Natives-(DMs)#DC_RemovePrivateReaction)
+* [DC_AddReaction](Natives-(Reactions)#DC_AddReaction)
+* [DC_RemoveReaction](Natives-(Reactions)#DC_RemoveReaction)
+* [DC_AddPrivateReaction](Natives-(Reactions)#DC_AddPrivateReaction)
+* [DC_RemovePrivateReaction](Natives-(Reactions)#DC_RemovePrivateReaction)
 
 ## Notes
 
