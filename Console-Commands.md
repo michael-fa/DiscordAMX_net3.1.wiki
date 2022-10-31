@@ -62,3 +62,21 @@
 >    None.
 >* **Description:**
 >    * Prints all guilds to console including information about them.
+
+***
+
+#### <a name="banuser">banuser</a>
+>* **Parameters:**
+>    * `userid`: The user's discord 17-18 digit id!**
+>* **Description:**
+>    * Ban the users from all interaction (internal) blocking him.
+>    * The users ID will be put inside the bans.txt in the DiscordAMX main directory.
+>    * Manually removing/adding users is possible.
+
+***
+
+#### <a name="banuser">unbanuser</a>
+>* **Parameters:**
+>    * `userid`: The user's discord 17-18 digit id!**
+>* **Description:**
+>    * Allows all interaction for the user, removing him from the ban.txt list.
