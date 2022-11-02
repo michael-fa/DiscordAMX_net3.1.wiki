@@ -118,11 +118,29 @@ With member discriminator is refered to their 'Username#0001' name.
 
 ***
 
-#### <a name="DC_BanUser">DC_BanUser`(memberid)`</a>
+#### <a name="DC_BanUser">DC_BanUser`(userid)`</a>
 >* **Parameters:**
->    * `memberid`: The id of the member to revoke the role.
+>    * `userid`: The id of the user to ban.
 >* **Returns:**
->    * This function bans a user from any bot interaction (returning true if succeeded). Works about 90% - Open an [Issue](https://github.com/michael-fa/DiscordAMX/issues) if you found a bug.
+>    * This function bans a user from any bot interaction globally (returning true if succeeded). Works about 90% - Open an [Issue](https://github.com/michael-fa/DiscordAMX/issues) if you found a bug.
+>    ℹ️ Bans are stored in the programs main directory in a file called bans.txt
+
+***
+
+#### <a name="DC_UnbanUser">DC_UnbanUser`(userid)`</a>
+>* **Parameters:**
+>    * `userid`: The id of the user to unban.
+>* **Returns:**
+>    * This function unbans the user from all interaction with bot bot, globally. Returns true if succeeded.
+>    ℹ️ Bans are stored in the programs main directory in a file called bans.txt
+
+***
+#### <a name="DC_IsUserBanned">DC_IsUserBanned`(userid)`</a>
+>* **Parameters:**
+>    * `userid`: The id of the user to check for.
+>* **Returns:**
+>    * Returns true if banned, false if not.
+>    ℹ️ Bans are stored in the programs main directory in a file called bans.txt
 
 
 
