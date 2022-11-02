@@ -64,6 +64,8 @@ With member discriminator is refered to their 'Username#0001' name.
 >    * Always 1 on success, 0 on failure.
    ⚠️ **Currently untested, open an issue if it's not working!**
 
+***
+
 #### <a name="DC_UnbanMember">DC_UnbanMember`(guildid, memberid)`</a>
 >* **Parameters:**
 >    * `guildid`: The Guild with the target user in it.
@@ -71,6 +73,8 @@ With member discriminator is refered to their 'Username#0001' name.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
    ⚠️ **Currently untested, open an issue if it's not working!**
+
+***
  
 #### <a name="DC_TimeoutMember">DC_TimeoutMember`(guildid, memberid)`</a>
 >* **Parameters:**
@@ -81,6 +85,48 @@ With member discriminator is refered to their 'Username#0001' name.
 >* **Returns:**
 >    * Always 1 on success, 0 on failure.
    ⚠️ **Currently untested, open an issue if it's not working!**
+
+***
+
+#### <a name="DC_MemberHasRole">DC_MemberHasRole`(guildid, memberid, role_name[])`</a>
+>* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
+>    * `memberid`: The id of the member to perform the role check.
+>    * `role_name`: The name of the role
+>* **Returns:**
+>    * When used, this checks if the user has `role_name` as a granted discord role and return true. False if not granted.
+
+***
+
+#### <a name="DC_SetMemberRole">DC_SetMemberRole`(guildid, memberid, role_name[])`</a>
+>* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
+>    * `memberid`: The id of the member to give an role.
+>    * `role_name`: The name of the role to give.
+>* **Returns:**
+>    * Returns true if successfully granted a user role permissions. And false if any errors occurred.
+
+***
+
+#### <a name="DC_RevokeMemberRole">DC_RevokeMemberRole`(guildid, memberid, role_name[])`</a>
+>* **Parameters:**
+>    * `guildid`: The Guild with the target user in it.
+>    * `memberid`: The id of the member to revoke the role.
+>    * `role_name`: The name of the role to revoke.
+>* **Returns:**
+>    * Returns true if successfully **revoked** users role permissions. And false if any errors occurred.
+
+***
+
+#### <a name="DC_BanUser">DC_BanUser`(memberid)`</a>
+>* **Parameters:**
+>    * `memberid`: The id of the member to revoke the role.
+>* **Returns:**
+>    * This function bans a user from any bot interaction (returning true if succeeded). Works about 90% - Open an [Issue](https://github.com/michael-fa/DiscordAMX/issues) if you found a bug.
+
+
+
+******
 
 ## <b>How it works (script-side ids):</b>
 On the bot's startup, all discord servers and their users are scanned for the first time. After everything has been retrieved, each discord server has an simple (just for this programs own use) **integer ID applied.** 
