@@ -26,7 +26,7 @@
 
 ***
 
-#### <a name="strformat">strformat`(dest[], size=sizeof dest, bool:pack=true, const format[], {Fixed,Float,_}:...);`</a>
+#### <a name="strformat">strformat`(dest[], size=sizeof dest, bool:pack=true, const format[], {Fixed,Float,_}:...)`</a>
 >* **Parameters:**
 >    * `dest`: The destination to copy the formatted text to.
 >    * `size`: The destination's size.
@@ -40,7 +40,7 @@
 
 ***
 
-#### <a name="gettimestamp">gettimestamp`();`</a>
+#### <a name="gettimestamp">gettimestamp`()`</a>
 >* **Parameters:**
 >    * None.
 >* **Returns:**
@@ -49,7 +49,7 @@
 ***
 
 
-#### <a name="LoadScript">LoadScript`(script[]);`</a>
+#### <a name="LoadScript">LoadScript`(script[])`</a>
 >* **Parameters:**
 >    * `script[]`: The name of the script's AMX file inside /scripts/
 >* **Returns:**
@@ -57,7 +57,7 @@
 
 ***
 
-#### <a name="UnloadScript">UnloadScript`(script[]);`</a>
+#### <a name="UnloadScript">UnloadScript`(script[])`</a>
 >* **Parameters:**
 >    * `script[]`: The name of the script that has been loaded previously.
 >* **Returns:**
@@ -71,6 +71,17 @@ This function does a simple thing; Comparing two strings.
 >* **Parameters:**
 >    * `string`: The string to compare from.
 >    * `compare`: The string to compare it with.
->    * `ignorecase`: Mark that higher/lower-case letters should be treated equal.
+>    * `ignorecase`: If higher/lower-case letters should be treated equal.
 >* **Returns:**
 >    * 1 if strings are equal, 0 if not.
+
+***
+
+This function calls a remote function in any loaded script.
+#### <a name="CallRemoteFunction">CallRemoteFunction`(function[], format[], {Float, _}:...)`</a>
+>* **Parameters:**
+>    * `function`: The name of the function to call.
+>    * `format`: The parameter's types, i(nteger), f(loat) and s(tring), in a string.
+>    * `{Float,...}`: The values to pass.
+>* **Returns:**
+>    * This function always returns 1.
