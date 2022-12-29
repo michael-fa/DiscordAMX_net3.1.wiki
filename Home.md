@@ -13,9 +13,9 @@
 * Paste your application bot token inside the file called `bot.token` in the main directory of discordamx!
 * Use [the WIKI](https://github.com/michael-fa/DiscordAMX/wiki) to create your own pawn script!
 
-## Notes / Warnings:
+## Important Information / Warnings:
 
 * Discord Channel, User, Role, Message or any other ID's, are usually 17-18 digits. Please keep in mind- there is ID handling for **GUILD** members (not users via DM) and guild's, making scripting somewhat easier.
-<b>To be able to see the ID's inside your discord application, make sure you have [DEVELOPER MODE](https://discord.com/developers/docs/game-sdk/store) enabled! If something should be changed inside your script to "NONE", use ID "000000000000000000" as a "NULL".
-* Everything is expiremental and not guaranteed to work! Things can change completely or just slightly depending on how they work out.
-* Member ID's and other (scriptside) ID's start at 1 not 0!  0 = INVALID_USER 
+<b>To be able to see the ID's inside your discord application, make sure you have [DEVELOPER MODE](https://discord.com/developers/docs/game-sdk/store) enabled! If a message is meant to go out 
+* Everything is experimental and not guaranteed to work! Things can change completely or just slightly depending on how they work out.
+* Member ID's and other (script-side) ID's start at 1 not 0!  0 = INVALID_USER, INVALID_TIMER, INVALID_EMBED...
