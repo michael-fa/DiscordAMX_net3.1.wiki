@@ -1,7 +1,7 @@
 [Home](Home)
 
 ## Reference
-[comment]: <> * [Console-Commands](Console-Commands)
+[comment]: <> * ([Console-Commands](Console-Commands))
 * [Natives](Natives)
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
